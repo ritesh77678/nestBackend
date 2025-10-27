@@ -1,5 +1,5 @@
 import { InjectRepository } from "@nestjs/typeorm";
-import { RegisterDto } from "./dto/regiser.dto";
+import { RegisterDto } from "./dto/register.dto";
 import { User } from "../users/users.entity";
 import { Repository } from "typeorm";
 import { ConflictException, Injectable, NotFoundException, UnauthorizedException } from "@nestjs/common";

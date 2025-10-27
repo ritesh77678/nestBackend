@@ -1,5 +1,5 @@
 import { Body, Controller, Post, Res } from "@nestjs/common";
-import { RegisterDto } from "./dto/regiser.dto";
+import { RegisterDto } from "./dto/register.dto";
 import { AuthService } from "./auth.service";
 import { type Response } from "express";
 import { LoginDto } from "./dto/login.dto";
